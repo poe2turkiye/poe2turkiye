@@ -14,7 +14,6 @@
 - **[Rehberler](https://poe2turkiye.com/rehberler):** Başlangıç, pasif ağaç, currency, ekipman, endgame, crafting ve lig mekanikleri.
 - **[Buildler](https://poe2turkiye.com/buildler):** Sınıf ve Ascendancy seçimine göre skill, support gem ve ekipman tercihleri.
 - **[Görevler](https://poe2turkiye.com/gorevler):** Kampanya bölümlerindeki görev sırası, ödüller ve dikkat edilmesi gereken noktalar.
-- **[Wiki](https://poe2turkiye.com/wiki):** Sınıflar, Ascendancy'ler, beceriler, gem'ler ve ekipman için Türkçe başvuru sayfaları.
 - **[Haberler](https://poe2turkiye.com/haber):** Yamalar, lig duyuruları ve etkinliklerin Türkçe özetleri.
 - **[Forum](https://poe2turkiye.com/forum):** Soru, build paylaşımı ve deneyim tartışması.
 
