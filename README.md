@@ -7,6 +7,7 @@
 [![Website](https://img.shields.io/badge/Website-poe2turkiye.com-1a1a2e?logo=googlechrome&logoColor=white)](https://poe2turkiye.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-@poe2turkiye-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@poe2turkiye)
 [![X](https://img.shields.io/badge/X-@poe2turkiye-000000?logo=x&logoColor=white)](https://x.com/poe2turkiye)
+[![TikTok](https://img.shields.io/badge/TikTok-@poe2turkiye-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@poe2turkiye)
 [![Kick](https://img.shields.io/badge/Kick-poe2turkiye-53FC18?logo=kick&logoColor=black)](https://kick.com/poe2turkiye)
 
 ## Sitede neler var?
