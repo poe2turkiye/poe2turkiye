@@ -25,6 +25,7 @@
 - Site: [poe2turkiye.com](https://poe2turkiye.com/)
 - YouTube: [@poe2turkiye](https://www.youtube.com/@poe2turkiye) — ilk video: [Karakter Oluşturma Rehberi](https://www.youtube.com/watch?v=Yv64yzf-fks)
 - X: [@poe2turkiye](https://x.com/poe2turkiye)
+- TikTok: [@poe2turkiye](https://www.tiktok.com/@poe2turkiye)
 - Kick: [kick.com/poe2turkiye](https://kick.com/poe2turkiye)
 - Forum: [poe2turkiye.com/forum](https://poe2turkiye.com/forum)
 - E-posta: [info@poe2turkiye.com](mailto:info@poe2turkiye.com)
